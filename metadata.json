@@ -1,0 +1,6 @@
+{
+  "name": "BidPulse AI",
+  "description": "AI Grant & RFP Response Automation Platform with deterministic compliance extraction, verified evidence citations, readiness scoring, human approval gates, and audit self-evaluation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
